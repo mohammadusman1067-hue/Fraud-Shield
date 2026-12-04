@@ -1,0 +1,6 @@
+{
+  "name": "Fraud Shield",
+  "description": "Explainable AI scam message and URL risk analyzer powered by Gemini to help users verify suspicious digital requests safely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
